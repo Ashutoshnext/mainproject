@@ -6,7 +6,7 @@ function App() {
 
   return (
    <>
-    <div className="container">
+    <div className="container" style={{width:'100%',height:'100vh' , backgroundColor:'black',color:'white'}}>
       <h1>{count}</h1>
       <button onClick={()=>setCount(count+1)}>➕</button>
       <button onClick={()=>setCount(count-1)}>➖</button>
